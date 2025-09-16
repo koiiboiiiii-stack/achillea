@@ -1,0 +1,13 @@
+<div id="statuscafe"><div id="statuscafe-username"></div><div id="statuscafe-content"></div></div><script src="https://status.cafe/current-status.js?name=achillea" defer></script>
+#statuscafe {
+    padding: .5em;
+    background-color: #ffe3e4;
+    border: 1px solid midnightblue;
+}
+#statuscafe-username {
+    margin-bottom: .5em;
+}
+#statuscafe-content {
+    margin: 0 1em 0.5em 1em;
+  data-show-tab-bar='no'
+}
